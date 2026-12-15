@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.15.1300** — Walk Oakford Avenue, stop at the Gauley ranger station for directions to Big Rock, then follow the orange blazes at Salmon Run and save three lake views in Gallery > Trail. Look for a regraded launch, smaller shoreline stones, softer reflections on Low and traffic tuned to local road counts.
+**Current build: 2026.12.15.1445** — Come inside Richwood Public Library and City Hall on weekdays, try HollerSound at the stage mic, or visit Bloomfield on East Main. Find the new lookout and mural, cross the bridge to the Maple Street steps and try High Water Mark on Hinkle Branch. Includes a smaller desktop map texture and terrain fixes.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
