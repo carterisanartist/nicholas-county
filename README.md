@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.14.1915** — Visit the Richwood depot for a fishing guide, rent a kayak at Battle Run, or meet the Friday night crowd under Curtin Bridge. Explore Salmon Run and the rebuilt marina.
+**Current build: 2026.12.14.2033** — Enter the Richwood depot museum at the center door on Edgewood Avenue. Explore the telegraph desk and baggage cart, and pick up a fishing guide at the ticket window.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
