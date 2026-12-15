@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.14.2033** — Enter the Richwood depot museum at the center door on Edgewood Avenue. Explore the telegraph desk and baggage cart, and pick up a fishing guide at the ticket window.
+**Current build: 2026.12.15.0925** — Visit the Friday farmers market outside the Richwood depot from 3 to 7 p.m. June through October. Buy apples and pepperoni rolls, then follow the paths to the sundial and solar array at Helios Park.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
