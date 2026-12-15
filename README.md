@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.15.0925** — Visit the Friday farmers market outside the Richwood depot from 3 to 7 p.m. June through October. Buy apples and pepperoni rolls, then follow the paths to the sundial and solar array at Helios Park.
+**Current build: 2026.12.15.1300** — Walk Oakford Avenue, stop at the Gauley ranger station for directions to Big Rock, then follow the orange blazes at Salmon Run and save three lake views in Gallery > Trail. Look for a regraded launch, smaller shoreline stones, softer reflections on Low and traffic tuned to local road counts.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
