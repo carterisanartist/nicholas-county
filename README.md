@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.15.1851** — Visit Richwood Post Office for a Ramson Station photo stamp. Buy and decorate the red house, trade saved tracks in Holler Sound, stay at Camp Splinter and fish the Cranberry and Cherry. See new East Main windows, churches, the Family Center and Post 97. Includes county road clearance fixes.
+**Current build: 2026.12.15.2228** — Walk into Mansfield's by the Cherry River bridge on Oakford and try Holler Sound at the band microphone. Visit the Long Point trailhead and take an overlook photo. Explore East Main and Walnut in Richwood, the Summersville street clock and U Save. Includes river, bridge and traffic fixes.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
