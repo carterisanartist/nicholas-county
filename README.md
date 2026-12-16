@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.15.1654** — Skate at Sawdust on Commercial Avenue on Friday and Saturday nights, search Maps for the Three Bears and Party Rock area and follow the Salmon Run photo trail. See the lake drop in fall and refill in spring. Includes adjustments to water clarity and reflections.
+**Current build: 2026.12.15.1851** — Visit Richwood Post Office for a Ramson Station photo stamp. Buy and decorate the red house, trade saved tracks in Holler Sound, stay at Camp Splinter and fish the Cranberry and Cherry. See new East Main windows, churches, the Family Center and Post 97. Includes county road clearance fixes.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
