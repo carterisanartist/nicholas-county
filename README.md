@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.17.0531** — Walk Fork Mountain from Hinkle Bridge or take the Spencer Run doubletrack. The two trails meet above Desert Branch. Operate the miniature steam loader inside Gauley Ranger Station, then follow the North Fork downstream from Milk Rock to the shallows. Big Rock has a new gravel approach. High graphics can still stutter. Linked vocal count-ins remain experimental.
+**Current build: 2026.12.17.1308** — Clap along to your own songs at Mansfield's and Richwood City Hall to earn fans. Walk the new sandstone edge at Salmon Run, fish for rock bass and green sunfish, or visit the fishing deck, kayak float and swimmers at Battle Run. Follow the Milk Rock spill downriver as the current clears. High graphics can still stutter. Linked vocal count-ins remain experimental.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
