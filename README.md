@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.17.1308** — Clap along to your own songs at Mansfield's and Richwood City Hall to earn fans. Walk the new sandstone edge at Salmon Run, fish for rock bass and green sunfish, or visit the fishing deck, kayak float and swimmers at Battle Run. Follow the Milk Rock spill downriver as the current clears. High graphics can still stutter. Linked vocal count-ins remain experimental.
+**Current build: 2026.12.17.1438** — Meet Carter at Milk Rock with his new look. At the DQ on Broad Street in Summersville, walk inside or stop with the pickup window on your left and press E or controller X. Open 7 am to 10 pm. High settings can still stutter.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
