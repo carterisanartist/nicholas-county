@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.16.2336** — Swim from Milk Rock into the deeper pool and wade out downriver. See the new boulder run and current below the ledge. Look for the wet meadow on Salmon Run Road and check out the restored concrete ramp and wooden boarding deck. High graphics can still stutter. Linked vocal count-ins remain experimental.
+**Current build: 2026.12.17.0208** — Meet Carter and Dale for airsoft at the slab past Gauley Ranger Station, follow them down for a swim and watch for the white Jeep. See how the spill moves through the sandstone ledges over five minutes. Fish the public north arm at Salmon Run and revisit in winter. High graphics can still stutter. Linked vocal count-ins remain experimental.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
@@ -15,7 +15,7 @@ the launcher menu can go back to it.
 
 1. Download **[Install-Nicholas-County.cmd](https://github.com/carterisanartist/nicholas-county/releases/latest/download/Install-Nicholas-County.cmd)** and double-click it.
    (If Windows SmartScreen warns about it: *More info → Run anyway*.)
-2. The launcher opens and downloads the game (about 3.2 GB), then puts **Nicholas County** on your Desktop, in the Start
+2. The launcher opens and downloads the game (about 3.0 GB), then puts **Nicholas County** on your Desktop, in the Start
    menu, and in your Steam library.
 
 Or from PowerShell:
