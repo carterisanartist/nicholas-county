@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.16.1737** — Meet Dale down the river trail from the old soda plant slab on Marlinton Road. Explore Salmon Run, the weekend gathering on the lake, Battle Run, Richwood and Summersville. Cleaner lighting, a simpler HUD and a new minimap. Hold / for field details. Known issue on High - reflection updates can cause brief stutters.
+**Current build: 2026.12.16.2117** — From Richwood, drive past Gauley Ranger Station and turn right before Hinkle Bridge. Find the old slab after 8 PM, follow Dale to the river, and watch for the white Jeep. New driving instruments, phone layout and vocal booth. Link the count-in on matching private takes. Recordings stay on each device. High can still stutter. Two-device timing is experimental.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
