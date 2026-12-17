@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.15.2228** — Walk into Mansfield's by the Cherry River bridge on Oakford and try Holler Sound at the band microphone. Visit the Long Point trailhead and take an overlook photo. Explore East Main and Walnut in Richwood, the Summersville street clock and U Save. Includes river, bridge and traffic fixes.
+**Current build: 2026.12.16.1737** — Meet Dale down the river trail from the old soda plant slab on Marlinton Road. Explore Salmon Run, the weekend gathering on the lake, Battle Run, Richwood and Summersville. Cleaner lighting, a simpler HUD and a new minimap. Hold / for field details. Known issue on High - reflection updates can cause brief stutters.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
