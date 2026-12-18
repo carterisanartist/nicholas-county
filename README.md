@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.17.1548** — Play a set by the jukebox at AC's Lounge in Richwood. At a live mic choose the beat alone or listen to your saved vocal locally. A linked booth now shows when your partner has scheduled your beat. Visit the new path planting behind the Salmon Run kayak float. Includes Carter at Milk Rock and the Broad Street drive-through. Linked recording remains experimental and high settings can stutter.
+**Current build: 2026.12.18.0035** — Find Salmon Run Point Trail in Maps. Pin the lot or trailhead and follow blue to the orange blazes. Open released music directly from listener posts in Hollerbook. Carter keeps his curls across placements with lighter geometry at a distance. Linked recording remains experimental.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
