@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.18.0035** — Find Salmon Run Point Trail in Maps. Pin the lot or trailhead and follow blue to the orange blazes. Open released music directly from listener posts in Hollerbook. Carter keeps his curls across placements with lighter geometry at a distance. Linked recording remains experimental.
+**Current build: 2026.12.18.1203** — Starts quieter for everyone. Press F10 to mute or unmute. P opens the phone, then Settings has Game volume and a separate phone slider. Use 3 or RB for your fishing rod. Walk past paired shade trees and benches on the Salmon Run fishing causeway.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
