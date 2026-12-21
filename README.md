@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.21.1002** — Visit Mountain Lake. Walk through Campfire Grill, order at the counter and take the deck stairs down to the outdoor theater. Bring a track from HollerSound to the mic and Carter moves to its tempo. Leaving the set returns him to normal movement.
+**Current build: 2026.12.21.1237** — Step into the box at Pratt Park in Richwood. The big diamond has a corrected first base, new fencing and dugouts. Take five pitches with a two-handed swing, an over-the-shoulder view and a compact scorecard. Walk away to return to free roam.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
