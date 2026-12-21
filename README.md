@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.21.0037** — Carter takes shorter steps into sharp turns, bends on landing and plants his feet on slopes. Follow the blazes from Salmon Run, check the map inside the Park Road welcome center or walk past the Long Point photo stop to the outer ledge. Cross the Cranberry on the Woodbine trestle. Look for the green screen door at 19 East Main in Richwood and the blue shingles at Gauley Ranger Station.
+**Current build: 2026.12.21.0328** — Explore the cove at Salmon Run in summer and watch for three kayaks and a bass boat. Walk the shoreline past sandstone shelves or come back at winter drawdown to see the exposed channel. In Richwood, take the Virginia steps from East Main toward East Walnut. Carter now balances on grades and swims with a rolling freestyle stroke.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
