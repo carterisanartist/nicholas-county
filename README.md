@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.20.2045** — Pin a destination from your phone or map to highlight nearby road routes on the minimap. The distance label shows straight-line range. On handhelds, choose Rod or Rifle outdoors. Hold Aim, tap Fire or Reload, then Sling to put it away. Small fish now show tenths of an ounce.
+**Current build: 2026.12.21.0037** — Carter takes shorter steps into sharp turns, bends on landing and plants his feet on slopes. Follow the blazes from Salmon Run, check the map inside the Park Road welcome center or walk past the Long Point photo stop to the outer ledge. Cross the Cranberry on the Woodbine trestle. Look for the green screen door at 19 East Main in Richwood and the blue shingles at Gauley Ranger Station.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
