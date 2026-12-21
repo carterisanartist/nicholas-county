@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.21.0328** — Explore the cove at Salmon Run in summer and watch for three kayaks and a bass boat. Walk the shoreline past sandstone shelves or come back at winter drawdown to see the exposed channel. In Richwood, take the Virginia steps from East Main toward East Walnut. Carter now balances on grades and swims with a rolling freestyle stroke.
+**Current build: 2026.12.21.0602** — Walk the wider timber dock at Salmon Run and fish above the water as the lake drops. Follow the gravel track toward Mountain Lake or take the marked footpath around the seasonal gate. Carter eases into a swim at the shoreline, with small splashes as his hands enter the water.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
