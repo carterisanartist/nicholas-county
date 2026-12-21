@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.21.1237** — Step into the box at Pratt Park in Richwood. The big diamond has a corrected first base, new fencing and dugouts. Take five pitches with a two-handed swing, an over-the-shoulder view and a compact scorecard. Walk away to return to free roam.
+**Current build: 2026.12.21.1456** — Search Party Rock in Maps and follow the ring from Salmon Run. During summer pool on Saturdays and Sundays from 2 to 8 PM, use the radio on the middle ledge to join the dancers. Walk away to stop. Back in Richwood, walk the open bleachers at Pratt and City Park and try the corrected Riverside diamond.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
