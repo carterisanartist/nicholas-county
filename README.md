@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.18.1203** — Starts quieter for everyone. Press F10 to mute or unmute. P opens the phone, then Settings has Game volume and a separate phone slider. Use 3 or RB for your fishing rod. Walk past paired shade trees and benches on the Salmon Run fishing causeway.
+**Current build: 2026.12.20.2045** — Pin a destination from your phone or map to highlight nearby road routes on the minimap. The distance label shows straight-line range. On handhelds, choose Rod or Rifle outdoors. Hold Aim, tap Fire or Reload, then Sling to put it away. Small fish now show tenths of an ounce.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
