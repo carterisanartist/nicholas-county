@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.21.0602** — Walk the wider timber dock at Salmon Run and fish above the water as the lake drops. Follow the gravel track toward Mountain Lake or take the marked footpath around the seasonal gate. Carter eases into a swim at the shoreline, with small splashes as his hands enter the water.
+**Current build: 2026.12.21.0748** — Carter plants a foot and shifts his weight when braking or reversing a sprint. Cast from the dock at Salmon Run to see the new shoulder windup, hook set and reeling motion. Letting up on the reel now holds the handle in place.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
