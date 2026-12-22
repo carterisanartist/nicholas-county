@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.22.0250** — Search for Exxon on the phone and follow the pin to Summersville Mart on Merchants Walk. Walk inside between 5 AM and 11 PM, browse the aisles and buy a warm pepperoni roll, coffee or water at the register.
+**Current build: 2026.12.22.0514** — Take a kayak to the split float at Salmon Run. The gangway now meets the lowered sidewalk to the fishing pier. Follow the short posts from the unload or take the upper road west. Restored hardwoods shade the launch and the turn toward the point.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
