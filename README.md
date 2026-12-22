@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.21.1632** — Shoot hoops on the rebuilt gray court by Richwood pool. Hold to gather and let go at Release now. Look for fans at Pratt on Wednesday evenings and Riverside on Saturdays from April through June. Summer sunsets now last until 8:45 PM.
+**Current build: 2026.12.21.1908** — Meet the running group on Salmon Run Road on Mondays from 5 PM. Try the first left gravel lot in summer and the second in spring and fall. Find Three Bears in Maps and choose Walk to Three Bears. The guide follows tight bends. See the sandstone across the cove at summer and winter levels.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
