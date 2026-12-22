@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.21.2056** — Find Sterling Spencer Sculpture Garden on East Main in Richwood. Hear the keyboard set on the first Friday of June, July and August from 7 to 9 PM. Walk up to the landing for a view of Main. New shrubs and flowers appear in yards across the county.
+**Current build: 2026.12.21.2254** — Look up Rosewood Coffee in Maps and head to East Main Street in Richwood. Go inside during the morning, order at the counter and look out across Main from the parlor. Businesses with a front door now use that door for their phone map pins.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
