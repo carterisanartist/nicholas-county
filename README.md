@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.22.1053** — Walk Oakford bridge for a fresh look at the Cherry River. The bank below Mansfield's has a new grass shelf, gravel and trees. At Gauley Ranger Station look for the smaller highway sign, the wider parking lot and the new sidewalk. Use the main entrance for the ranger desk and working log loader.
+**Current build: 2026.12.22.1245** — Visit Mansfield's at Oakford Bridge in Richwood. Walk through the workshop to see the new display windows, service bay and relief tables. Outside, follow the lane past the ice chest, covered landing and the parked pickup to the old mart.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
