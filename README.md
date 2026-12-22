@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.22.0514** — Take a kayak to the split float at Salmon Run. The gangway now meets the lowered sidewalk to the fishing pier. Follow the short posts from the unload or take the upper road west. Restored hardwoods shade the launch and the turn toward the point.
+**Current build: 2026.12.22.1053** — Walk Oakford bridge for a fresh look at the Cherry River. The bank below Mansfield's has a new grass shelf, gravel and trees. At Gauley Ranger Station look for the smaller highway sign, the wider parking lot and the new sidewalk. Use the main entrance for the ranger desk and working log loader.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
