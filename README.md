@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.21.2254** — Look up Rosewood Coffee in Maps and head to East Main Street in Richwood. Go inside during the morning, order at the counter and look out across Main from the parlor. Businesses with a front door now use that door for their phone map pins.
+**Current build: 2026.12.22.0018** — Walk east from Rosewood Coffee in Richwood to see the flowering trees, tulips and green rails inspired by a 2008 photo of the old flower shops. Look for new concrete slab joints and asphalt repairs on the way.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
