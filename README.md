@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.22.0018** — Walk east from Rosewood Coffee in Richwood to see the flowering trees, tulips and green rails inspired by a 2008 photo of the old flower shops. Look for new concrete slab joints and asphalt repairs on the way.
+**Current build: 2026.12.22.0137** — The service lane by the Corridor L mechanic job is open again. Drive past the new pump islands at Merchants Walk, look for the high roadside sign, and check out the restored trim and lights on the F-250. The shop exterior and pumps are scenery.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
