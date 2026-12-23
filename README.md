@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.22.1851** — At the big diamond in Pratt Park, walk the first-base aisle from the backstop to the dugout, then round the other side to the third-base seats. The double fence is gone and the stands and spectators have moved together to open the corner.
+**Current build: 2026.12.22.2205** — Stop at 4 Seasons Outfitters for a tying vise, fly rod or lake baitcaster. Tie a fly with deer hair or feathers and fish the Cranberry. Try the recurve and crossbow, drive the Laurel pickup and play nine holes at Cherry Hill. Includes the Milk Rock cleanup choice and Hollerbook updates.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
