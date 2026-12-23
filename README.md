@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.22.1245** — Visit Mansfield's at Oakford Bridge in Richwood. Walk through the workshop to see the new display windows, service bay and relief tables. Outside, follow the lane past the ice chest, covered landing and the parked pickup to the old mart.
+**Current build: 2026.12.22.1851** — At the big diamond in Pratt Park, walk the first-base aisle from the backstop to the dugout, then round the other side to the third-base seats. The double fence is gone and the stands and spectators have moved together to open the corner.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
