@@ -3,7 +3,7 @@
 Walk, drive and brawl around the real Nicholas County, West Virginia. Start at home in Richwood;
 the whole county is out there.
 
-**Current build: 2026.12.22.2326** — Salmon Run now has a clear two-way parking aisle and a longer low-water launch. Follow the old ramp down to the broad gravel-edged apron when the lake drops in winter.
+**Current build: 2026.12.24.0215** — Pick up nightcrawlers at Ridgebasket in Summersville, visit the counter inside Jade Orchard in Craigsville and walk the new post office ramp in Nettie. This build also updates three pedestrian crossings and the fishing cast.
 
 These are early playtest builds. The launcher installs the game, adds it to Steam, and pulls the newest build every
 time you start it, so you only install once. Each start shows a small status window first: *Checking for updates…*,
